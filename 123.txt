@@ -1,0 +1,15 @@
+interface GigabitEthernet1/0/34
+ port link-type hybrid
+ undo port hybrid vlan 1
+ port hybrid vlan 188 2202 untagged
+ port hybrid pvid vlan 188
+ mac-vlan enable
+ loopback-detection enable
+ stp edged-port enable
+ dot1x critical vlan 188
+ dot1x critical recovery-action reinitialize
+ dot1x
+
+
+port hybrid vlan 713 2202 untagged
+ 239 204
